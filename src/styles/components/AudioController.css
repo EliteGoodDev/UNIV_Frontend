@@ -1,0 +1,9 @@
+.audio-controller {
+  @apply fixed bottom-4 right-4 z-50 pointer-events-auto;
+  z-index: 101;
+}
+
+.audio-button {
+  @apply bg-black/30 backdrop-blur-sm border border-orange-900/30 rounded-full p-2.5 
+         text-orange-200 hover:text-orange-300 transition-colors hover:bg-orange-900/20;
+}

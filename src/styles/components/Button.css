@@ -1,0 +1,52 @@
+.btn {
+  @apply px-3 sm:px-6 py-2 sm:py-3 rounded-lg backdrop-blur-sm text-sm sm:text-lg transition-all;
+}
+
+.btn-primary {
+  @apply bg-orange-900/20 hover:bg-orange-900/30 text-orange-200 border border-orange-900/30 hover:scale-105;
+}
+
+.btn-secondary {
+  @apply bg-orange-900/10 hover:bg-orange-900/20 text-orange-200 border border-orange-900/20;
+}
+
+.btn-icon {
+  @apply flex items-center justify-center gap-1.5 sm:gap-2 whitespace-nowrap;
+}
+
+.btn-group {
+  @apply flex flex-col sm:flex-row gap-1.5 sm:gap-4 w-auto mx-4;
+}
+
+/* Wallet Button Styles */
+.wallet-adapter-button {
+  @apply bg-orange-900/20 hover:bg-orange-900/30 text-orange-200 border border-orange-900/30 
+         rounded-lg px-3 sm:px-6 py-2 sm:py-3 text-sm sm:text-lg transition-all hover:scale-105
+         flex items-center justify-center gap-1.5 sm:gap-2 whitespace-nowrap;
+}
+
+.wallet-adapter-button-trigger {
+  background: none !important;
+}
+
+.wallet-adapter-dropdown {
+  @apply flex items-center;
+}
+
+@media (max-width: 640px) {
+  .btn-group {
+    @apply max-w-[280px];
+  }
+  
+  .btn {
+    @apply text-sm py-2 px-4;
+  }
+
+  .btn-icon {
+    @apply gap-2;
+  }
+
+  .btn svg {
+    @apply w-5 h-5;
+  }
+}
